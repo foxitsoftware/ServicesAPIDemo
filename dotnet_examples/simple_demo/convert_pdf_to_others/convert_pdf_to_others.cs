@@ -8,7 +8,7 @@
 // unless there is a separate license agreement with Foxit Software Inc. which explicitly grants you such rights.
 //
 // This file contains an example to demonstrate how to use Foxit Cloud API to convert pdf files to other files.
-// NOTE: before using this demo, you need to add the NuGet package RestSharp 110.2.0 and Newtonsoft.Json latest version.
+// NOTE: before using this demo, you need to add the NuGet package RestSharp 112.0.0 and Newtonsoft.Json latest version.
 
 
 using System;
